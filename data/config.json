@@ -2,6 +2,7 @@
   "hostName" : "tx.fhir.ch",
   "server": {
     "port": 3000,
+    "administratorEmail": "<-adminemail->",
     "cors": {
       "origin": true,
       "credentials": true
