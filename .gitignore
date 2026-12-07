@@ -1,3 +1,6 @@
 data/logs/*
 data/terminology-cache/*
 data/databases/*
+data/config.json.bup
+data/daily-report.json
+
