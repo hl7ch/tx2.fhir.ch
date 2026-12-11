@@ -16,8 +16,8 @@ BASE_URL="https://igs.raly.ch/tx.fhir.ch/cache-files"
 #    "sct_intl_20260601.cache"
 #)
 FILES=(
-    "sct_ch_20261207.cache"
-    "sct_intl_20261201.cache"
+    "sct_ch_20261207_v2.cache"
+    "sct_intl_20261201_v2.cache"
 )
 
 # Create the download directory if it doesn't exist
