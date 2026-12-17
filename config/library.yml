@@ -18,11 +18,11 @@ sources:
   - ucum:data/terminology-cache/ucum-essence-2.2.xml
 
   # SNOMED CT (International Edition)
-  - snomed-v2!:sct_intl_20261201_v2.cache
-  - snomed-v2:sct_ch_20261207_v2.cache
+  - snomed-v2!:sctv2_intl_20261201.cache
+  - snomed-v2:sctv2_ch_20261207.cache
 
   # LOINC (Logical Observation Identifiers Names and Codes)
-  - loinc:Loinc_2.82.db
+  #- loinc:Loinc_2.82.db
 
   # Other FHIR packages
   - npm!:ch.fhir.ig.ch-term#3.5.0-ci-build
