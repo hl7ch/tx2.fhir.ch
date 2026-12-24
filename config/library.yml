@@ -25,28 +25,29 @@ sources:
   #- loinc:Loinc_2.82.db
 
   # Other FHIR packages
-  - npm!:ch.fhir.ig.ch-term#3.5.0-ci-build
+  - npm!:ch.fhir.ig.ch-term#3.5.0
   - npm!:ch.fhir.ig.ch-term#3.4.0
   - npm:ch.fhir.ig.ch-term#3.3.0
   - npm:ch.fhir.ig.ch-term#3.2.0
   - npm:ch.fhir.ig.ch-term#3.1.0
-  - npm:ch.fhir.ig.ch-vacd#7.0.0-ballot
-  - npm:ch.fhir.ig.ch-epreg#1.0.0
+  - npm:ch.fhir.ig.ch-core#7.0.0
+  - npm:ch.fhir.ig.ch-vacd#7.0.0
+  - npm:ch.fhir.ig.ch-epreg#1.0.2
   - npm:ch.fhir.ig.ch-epl#1.0.1
-  - npm:ch.fhir.ig.ch-elm#1.14.0
+  - npm:ch.fhir.ig.ch-elm#1.16.0
   - npm:ch.fhir.ig.ch-crl#0.9.0
-  - npm:ch.fhir.ig.ch-ems#2.0.0-ballot
-  - npm:ch.fhir.ig.ch-emr#1.0.0-ballot
+  - npm:ch.fhir.ig.ch-ems#2.0.1
+  - npm:ch.fhir.ig.ch-emr#1.0.0
   - npm:ch.fhir.ig.ch-rad-order#2.0.1
-  - npm:ch.fhir.ig.ch-orf#3.0.2
+  - npm:ch.fhir.ig.ch-orf#3.0.3
   - npm:ch.fhir.ig.ch-lab-order#3.0.0
-  - npm:ch.fhir.ig.ch-lab-report#2.0.0
+  - npm:ch.fhir.ig.ch-lab-report#2.0.1
   - npm:ch.fhir.ig.ch-epreg#1.0.0
   - npm:ch.fhir.ig.ch-epr-fhir#5.0.0
   - npm:ch.fhir.ig.ch-idmp#1.0.0-ballot
   - npm:ch.fhir.ig.ch-emed-epr#3.0.0
   - npm:ch.fhir.ig.swissnoso#1.0.0
   - npm:swiss.mednet.fhir#0.20.0
-  - npm:ch.fhir.ig.ch-umzh-connect#1.0.0-ballot
-  - npm:ch.fhir.ig.ch-alis-connect#1.0.0-ballot
+  - npm:ch.fhir.ig.ch-umzh-connect#1.0.0
+  - npm:ch.fhir.ig.ch-alis-connect#1.0.0
 
